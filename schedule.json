@@ -1,0 +1,1769 @@
+[
+  {
+    "matchId": "M_G001",
+    "date": "Thursday, June 11",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Group A",
+    "stage_simple": "Group A",
+    "match": "Mexico vs South Africa",
+    "venue": "Mexico City, Mexico",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium",
+      "Tubi"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-11T15:00:00"
+  },
+  {
+    "matchId": "M_G002",
+    "date": "Thursday, June 11",
+    "time_et": "10:00 PM ET",
+    "time_uk": "3am",
+    "stage": "Group A",
+    "stage_simple": "Group A",
+    "match": "South Korea vs Czech Republic",
+    "venue": "Zapopan, Mexico",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-11T22:00:00"
+  },
+  {
+    "matchId": "M_G003",
+    "date": "Friday, June 12",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Group B",
+    "stage_simple": "Group B",
+    "match": "Canada vs Bosnia & Herzegovina",
+    "venue": "Toronto, Canada",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-12T15:00:00"
+  },
+  {
+    "matchId": "M_G004",
+    "date": "Friday, June 12",
+    "time_et": "9:00 PM ET",
+    "time_uk": "2am",
+    "stage": "Group D",
+    "stage_simple": "Group D",
+    "match": "USA vs Paraguay",
+    "venue": "Los Angeles, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-12T21:00:00"
+  },
+  {
+    "matchId": "M_G005",
+    "date": "Saturday, June 13",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Group B",
+    "stage_simple": "Group B",
+    "match": "Qatar vs Switzerland",
+    "venue": "Santa Clara, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-13T15:00:00"
+  },
+  {
+    "matchId": "M_G006",
+    "date": "Saturday, June 13",
+    "time_et": "6:00 PM ET",
+    "time_uk": "11pm",
+    "stage": "Group C",
+    "stage_simple": "Group C",
+    "match": "Brazil vs Morocco",
+    "venue": "New Jersey, USA",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-13T18:00:00"
+  },
+  {
+    "matchId": "M_G007",
+    "date": "Saturday, June 13",
+    "time_et": "9:00 PM ET",
+    "time_uk": "2am",
+    "stage": "Group C",
+    "stage_simple": "Group C",
+    "match": "Haiti vs Scotland",
+    "venue": "Foxborough, USA",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-13T21:00:00"
+  },
+  {
+    "matchId": "M_G008",
+    "date": "Sunday, June 14",
+    "time_et": "12:00 AM ET",
+    "time_uk": "5am",
+    "stage": "Group D",
+    "stage_simple": "Group D",
+    "match": "Australia vs Turkey",
+    "venue": "Vancouver, Canada",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-14T00:00:00"
+  },
+  {
+    "matchId": "M_G009",
+    "date": "Sunday, June 14",
+    "time_et": "1:00 PM ET",
+    "time_uk": "6pm",
+    "stage": "Group E",
+    "stage_simple": "Group E",
+    "match": "Germany vs Curacao",
+    "venue": "Houston, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-14T13:00:00"
+  },
+  {
+    "matchId": "M_G010",
+    "date": "Sunday, June 14",
+    "time_et": "4:00 PM ET",
+    "time_uk": "9pm",
+    "stage": "Group F",
+    "stage_simple": "Group F",
+    "match": "Netherlands vs Japan",
+    "venue": "Arlington, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-14T16:00:00"
+  },
+  {
+    "matchId": "M_G011",
+    "date": "Sunday, June 14",
+    "time_et": "7:00 PM ET",
+    "time_uk": "12am",
+    "stage": "Group E",
+    "stage_simple": "Group E",
+    "match": "Ivory Coast vs Ecuador",
+    "venue": "Philadelphia, USA",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-14T19:00:00"
+  },
+  {
+    "matchId": "M_G012",
+    "date": "Sunday, June 14",
+    "time_et": "10:00 PM ET",
+    "time_uk": "3am",
+    "stage": "Group F",
+    "stage_simple": "Group F",
+    "match": "Sweden vs Tunisia",
+    "venue": "Guadalupe, Mexico",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-14T22:00:00"
+  },
+  {
+    "matchId": "M_G013",
+    "date": "Monday, June 15",
+    "time_et": "12:00 PM ET",
+    "time_uk": "5pm",
+    "stage": "Group H",
+    "stage_simple": "Group H",
+    "match": "Spain vs Cape Verde",
+    "venue": "Atlanta, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-15T12:00:00"
+  },
+  {
+    "matchId": "M_G014",
+    "date": "Monday, June 15",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Group G",
+    "stage_simple": "Group G",
+    "match": "Belgium vs Egypt",
+    "venue": "Seattle, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-15T15:00:00"
+  },
+  {
+    "matchId": "M_G015",
+    "date": "Monday, June 15",
+    "time_et": "6:00 PM ET",
+    "time_uk": "11pm",
+    "stage": "Group H",
+    "stage_simple": "Group H",
+    "match": "Saudi Arabia vs Uruguay",
+    "venue": "Miami, USA",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-15T18:00:00"
+  },
+  {
+    "matchId": "M_G016",
+    "date": "Monday, June 15",
+    "time_et": "9:00 PM ET",
+    "time_uk": "2am",
+    "stage": "Group G",
+    "stage_simple": "Group G",
+    "match": "Iran vs New Zealand",
+    "venue": "Los Angeles, USA",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-15T21:00:00"
+  },
+  {
+    "matchId": "M_G017",
+    "date": "Tuesday, June 16",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Group I",
+    "stage_simple": "Group I",
+    "match": "France vs Senegal",
+    "venue": "New Jersey, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-16T15:00:00"
+  },
+  {
+    "matchId": "M_G018",
+    "date": "Tuesday, June 16",
+    "time_et": "6:00 PM ET",
+    "time_uk": "11pm",
+    "stage": "Group I",
+    "stage_simple": "Group I",
+    "match": "Iraq vs Norway",
+    "venue": "Foxborough, USA",
+    "networks": [
+      "FOX",
+      "Telemundo"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-16T18:00:00"
+  },
+  {
+    "matchId": "M_G019",
+    "date": "Tuesday, June 16",
+    "time_et": "9:00 PM ET",
+    "time_uk": "2am",
+    "stage": "Group J",
+    "stage_simple": "Group J",
+    "match": "Argentina vs Algeria",
+    "venue": "Kansas City, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-16T21:00:00"
+  },
+  {
+    "matchId": "M_G020",
+    "date": "Wednesday, June 17",
+    "time_et": "12:00 AM ET",
+    "time_uk": "5am",
+    "stage": "Group J",
+    "stage_simple": "Group J",
+    "match": "Austria vs Jordan",
+    "venue": "Santa Clara, USA",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-17T00:00:00"
+  },
+  {
+    "matchId": "M_G021",
+    "date": "Wednesday, June 17",
+    "time_et": "1:00 PM ET",
+    "time_uk": "6pm",
+    "stage": "Group K",
+    "stage_simple": "Group K",
+    "match": "Portugal vs DR Congo",
+    "venue": "Houston, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-17T13:00:00"
+  },
+  {
+    "matchId": "M_G022",
+    "date": "Wednesday, June 17",
+    "time_et": "4:00 PM ET",
+    "time_uk": "9pm",
+    "stage": "Group L",
+    "stage_simple": "Group L",
+    "match": "England vs Croatia",
+    "venue": "Arlington, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-17T16:00:00"
+  },
+  {
+    "matchId": "M_G023",
+    "date": "Wednesday, June 17",
+    "time_et": "7:00 PM ET",
+    "time_uk": "12am",
+    "stage": "Group L",
+    "stage_simple": "Group L",
+    "match": "Ghana vs Panama",
+    "venue": "Toronto, Canada",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-17T19:00:00"
+  },
+  {
+    "matchId": "M_G024",
+    "date": "Wednesday, June 17",
+    "time_et": "10:00 PM ET",
+    "time_uk": "3am",
+    "stage": "Group K",
+    "stage_simple": "Group K",
+    "match": "Uzbekistan vs Colombia",
+    "venue": "Mexico City, Mexico",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-17T22:00:00"
+  },
+  {
+    "matchId": "M_G025",
+    "date": "Thursday, June 18",
+    "time_et": "12:00 PM ET",
+    "time_uk": "5pm",
+    "stage": "Group A",
+    "stage_simple": "Group A",
+    "match": "Czech Republic vs South Africa",
+    "venue": "Atlanta, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-18T12:00:00"
+  },
+  {
+    "matchId": "M_G026",
+    "date": "Thursday, June 18",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Group B",
+    "stage_simple": "Group B",
+    "match": "Switzerland vs Bosnia & Herzegovina",
+    "venue": "Los Angeles, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-18T15:00:00"
+  },
+  {
+    "matchId": "M_G027",
+    "date": "Thursday, June 18",
+    "time_et": "6:00 PM ET",
+    "time_uk": "11pm",
+    "stage": "Group B",
+    "stage_simple": "Group B",
+    "match": "Canada vs Qatar",
+    "venue": "Vancouver, Canada",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-18T18:00:00"
+  },
+  {
+    "matchId": "M_G028",
+    "date": "Thursday, June 18",
+    "time_et": "9:00 PM ET",
+    "time_uk": "2am",
+    "stage": "Group A",
+    "stage_simple": "Group A",
+    "match": "Mexico vs South Korea",
+    "venue": "Zapopan, Mexico",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-18T21:00:00"
+  },
+  {
+    "matchId": "M_G029",
+    "date": "Friday, June 19",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Group D",
+    "stage_simple": "Group D",
+    "match": "USA vs Australia",
+    "venue": "Seattle, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-19T15:00:00"
+  },
+  {
+    "matchId": "M_G030",
+    "date": "Friday, June 19",
+    "time_et": "6:00 PM ET",
+    "time_uk": "11pm",
+    "stage": "Group C",
+    "stage_simple": "Group C",
+    "match": "Scotland vs Morocco",
+    "venue": "Foxborough, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-19T18:00:00"
+  },
+  {
+    "matchId": "M_G031",
+    "date": "Friday, June 19",
+    "time_et": "8:30 PM ET",
+    "time_uk": "1.30am",
+    "stage": "Group C",
+    "stage_simple": "Group C",
+    "match": "Brazil vs Haiti",
+    "venue": "Philadelphia, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-19T20:30:00"
+  },
+  {
+    "matchId": "M_G032",
+    "date": "Friday, June 19",
+    "time_et": "11:00 PM ET",
+    "time_uk": "4am",
+    "stage": "Group D",
+    "stage_simple": "Group D",
+    "match": "Turkey vs Paraguay",
+    "venue": "Santa Clara, USA",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-19T23:00:00"
+  },
+  {
+    "matchId": "M_G033",
+    "date": "Saturday, June 20",
+    "time_et": "1:00 PM ET",
+    "time_uk": "6pm",
+    "stage": "Group A",
+    "stage_simple": "Group A",
+    "match": "Netherlands vs Sweden",
+    "venue": "Houston, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-20T13:00:00"
+  },
+  {
+    "matchId": "M_G034",
+    "date": "Saturday, June 20",
+    "time_et": "4:00 PM ET",
+    "time_uk": "9pm",
+    "stage": "Group E",
+    "stage_simple": "Group E",
+    "match": "Germany vs Ivory Coast",
+    "venue": "Toronto, Canada",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-20T16:00:00"
+  },
+  {
+    "matchId": "M_G035",
+    "date": "Saturday, June 20",
+    "time_et": "8:00 PM ET",
+    "time_uk": "1am",
+    "stage": "Group E",
+    "stage_simple": "Group E",
+    "match": "Ecuador vs Curacao",
+    "venue": "Kansas City, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-20T20:00:00"
+  },
+  {
+    "matchId": "M_G036",
+    "date": "Sunday, June 21",
+    "time_et": "12:00 AM ET",
+    "time_uk": "5am",
+    "stage": "Group F",
+    "stage_simple": "Group F",
+    "match": "Tunisia vs Japan",
+    "venue": "Guadalupe, Mexico",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-21T00:00:00"
+  },
+  {
+    "matchId": "M_G037",
+    "date": "Sunday, June 21",
+    "time_et": "12:00 PM ET",
+    "time_uk": "5pm",
+    "stage": "Group H",
+    "stage_simple": "Group H",
+    "match": "Spain vs Saudi Arabia",
+    "venue": "Atlanta, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-21T12:00:00"
+  },
+  {
+    "matchId": "M_G038",
+    "date": "Sunday, June 21",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Group G",
+    "stage_simple": "Group G",
+    "match": "Belgium vs Iran",
+    "venue": "Los Angeles, USA",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-21T15:00:00"
+  },
+  {
+    "matchId": "M_G039",
+    "date": "Sunday, June 21",
+    "time_et": "6:00 PM ET",
+    "time_uk": "11pm",
+    "stage": "Group H",
+    "stage_simple": "Group H",
+    "match": "Uruguay vs Cape Verde",
+    "venue": "Miami, USA",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-21T18:00:00"
+  },
+  {
+    "matchId": "M_G040",
+    "date": "Sunday, June 21",
+    "time_et": "9:00 PM ET",
+    "time_uk": "2am",
+    "stage": "Group G",
+    "stage_simple": "Group G",
+    "match": "New Zealand vs Egypt",
+    "venue": "Vancouver, Canada",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-21T21:00:00"
+  },
+  {
+    "matchId": "M_G041",
+    "date": "Monday, June 22",
+    "time_et": "1:00 PM ET",
+    "time_uk": "6pm",
+    "stage": "Group J",
+    "stage_simple": "Group J",
+    "match": "Argentina vs Austria",
+    "venue": "Arlington, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-22T13:00:00"
+  },
+  {
+    "matchId": "M_G042",
+    "date": "Monday, June 22",
+    "time_et": "5:00 PM ET",
+    "time_uk": "10pm",
+    "stage": "Group I",
+    "stage_simple": "Group I",
+    "match": "France vs Iraq",
+    "venue": "Philadelphia, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-22T17:00:00"
+  },
+  {
+    "matchId": "M_G043",
+    "date": "Monday, June 22",
+    "time_et": "8:00 PM ET",
+    "time_uk": "1am",
+    "stage": "Group I",
+    "stage_simple": "Group I",
+    "match": "Norway vs Senegal",
+    "venue": "Toronto, Canada",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-22T20:00:00"
+  },
+  {
+    "matchId": "M_G044",
+    "date": "Monday, June 22",
+    "time_et": "11:00 PM ET",
+    "time_uk": "4am",
+    "stage": "Group J",
+    "stage_simple": "Group J",
+    "match": "Jordan vs Algeria",
+    "venue": "Santa Clara, USA",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-22T23:00:00"
+  },
+  {
+    "matchId": "M_G045",
+    "date": "Tuesday, June 23",
+    "time_et": "1:00 PM ET",
+    "time_uk": "6pm",
+    "stage": "Group K",
+    "stage_simple": "Group K",
+    "match": "Portugal vs Uzbekistan",
+    "venue": "Houston, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-23T13:00:00"
+  },
+  {
+    "matchId": "M_G046",
+    "date": "Tuesday, June 23",
+    "time_et": "4:00 PM ET",
+    "time_uk": "9pm",
+    "stage": "Group L",
+    "stage_simple": "Group L",
+    "match": "England vs Ghana",
+    "venue": "Foxborough, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-23T16:00:00"
+  },
+  {
+    "matchId": "M_G047",
+    "date": "Tuesday, June 23",
+    "time_et": "7:00 PM ET",
+    "time_uk": "12am",
+    "stage": "Group L",
+    "stage_simple": "Group L",
+    "match": "Panama vs Croatia",
+    "venue": "Foxborough, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-23T19:00:00"
+  },
+  {
+    "matchId": "M_G048",
+    "date": "Tuesday, June 23",
+    "time_et": "10:00 PM ET",
+    "time_uk": "3am",
+    "stage": "Group K",
+    "stage_simple": "Group K",
+    "match": "Colombia vs DR Congo",
+    "venue": "Zapopan, Mexico",
+    "networks": [
+      "FS1",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-23T22:00:00"
+  },
+  {
+    "matchId": "M_G049",
+    "date": "Wednesday, June 24",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Group B",
+    "stage_simple": "Group B",
+    "match": "Switzerland vs Canada",
+    "venue": "Vancouver, Canada",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-24T15:00:00"
+  },
+  {
+    "matchId": "M_G050",
+    "date": "Wednesday, June 24",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Group B",
+    "stage_simple": "Group B",
+    "match": "Bosnia & Herzegovina  vs Qatar",
+    "venue": "Seattle, USA",
+    "networks": [
+      "FS1",
+      "Universo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-24T15:00:00"
+  },
+  {
+    "matchId": "M_G051",
+    "date": "Wednesday, June 24",
+    "time_et": "6:00 PM ET",
+    "time_uk": "11pm",
+    "stage": "Group C",
+    "stage_simple": "Group C",
+    "match": "Morocco vs Haiti",
+    "venue": "Atlanta, USA",
+    "networks": [
+      "FS1",
+      "Universo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-24T18:00:00"
+  },
+  {
+    "matchId": "M_G052",
+    "date": "Wednesday, June 24",
+    "time_et": "6:00 PM ET",
+    "time_uk": "11pm",
+    "stage": "Group C",
+    "stage_simple": "Group C",
+    "match": "Scotland vs Brazil",
+    "venue": "Miami, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-24T18:00:00"
+  },
+  {
+    "matchId": "M_G053",
+    "date": "Wednesday, June 24",
+    "time_et": "9:00 PM ET",
+    "time_uk": "2am",
+    "stage": "Group A",
+    "stage_simple": "Group A",
+    "match": "South Africa vs South Korea",
+    "venue": "Guadalupe, Mexico",
+    "networks": [
+      "FS1",
+      "Universo"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-24T21:00:00"
+  },
+  {
+    "matchId": "M_G054",
+    "date": "Wednesday, June 24",
+    "time_et": "9:00 PM ET",
+    "time_uk": "2am",
+    "stage": "Group A",
+    "stage_simple": "Group A",
+    "match": "Czech Republic vs Mexico",
+    "venue": "Mexico City, Mexico",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-24T21:00:00"
+  },
+  {
+    "matchId": "M_G055",
+    "date": "Thursday, June 25",
+    "time_et": "4:00 PM ET",
+    "time_uk": "9pm",
+    "stage": "Group E",
+    "stage_simple": "Group E",
+    "match": "Curacao vs Ivory Coast",
+    "venue": "Philadelphia, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-25T16:00:00"
+  },
+  {
+    "matchId": "M_G056",
+    "date": "Thursday, June 25",
+    "time_et": "4:00 PM ET",
+    "time_uk": "9pm",
+    "stage": "Group E",
+    "stage_simple": "Group E",
+    "match": "Ecuador vs Germany",
+    "venue": "New Jersey, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-25T16:00:00"
+  },
+  {
+    "matchId": "M_G057",
+    "date": "Thursday, June 25",
+    "time_et": "7:00 PM ET",
+    "time_uk": "12am",
+    "stage": "Group F",
+    "stage_simple": "Group F",
+    "match": "Tunisia vs Netherlands",
+    "venue": "Kansas City, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-25T19:00:00"
+  },
+  {
+    "matchId": "M_G058",
+    "date": "Thursday, June 25",
+    "time_et": "7:00 PM ET",
+    "time_uk": "12am",
+    "stage": "Group F",
+    "stage_simple": "Group F",
+    "match": "Japan vs Sweden",
+    "venue": "Arlington, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-25T19:00:00"
+  },
+  {
+    "matchId": "M_G059",
+    "date": "Thursday, June 25",
+    "time_et": "10:00 PM ET",
+    "time_uk": "3am",
+    "stage": "Group D",
+    "stage_simple": "Group D",
+    "match": "Turkey vs USA",
+    "venue": "Los Angeles, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-25T22:00:00"
+  },
+  {
+    "matchId": "M_G060",
+    "date": "Thursday, June 25",
+    "time_et": "10:00 PM ET",
+    "time_uk": "3am",
+    "stage": "Group D",
+    "stage_simple": "Group D",
+    "match": "Paraguay vs Australia",
+    "venue": "Santa Clara, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-25T22:00:00"
+  },
+  {
+    "matchId": "M_G061",
+    "date": "Friday, June 26",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Group I",
+    "stage_simple": "Group I",
+    "match": "Norway vs France",
+    "venue": "Foxborough, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-26T15:00:00"
+  },
+  {
+    "matchId": "M_G062",
+    "date": "Friday, June 26",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Group I",
+    "stage_simple": "Group I",
+    "match": "Senegal vs Iraq",
+    "venue": "Toronto, Canada",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-26T15:00:00"
+  },
+  {
+    "matchId": "M_G063",
+    "date": "Friday, June 26",
+    "time_et": "8:00 PM ET",
+    "time_uk": "1am",
+    "stage": "Group H",
+    "stage_simple": "Group H",
+    "match": "Cape Verde vs Saudi Arabia",
+    "venue": "Houston, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-26T20:00:00"
+  },
+  {
+    "matchId": "M_G064",
+    "date": "Friday, June 26",
+    "time_et": "8:00 PM ET",
+    "time_uk": "1am",
+    "stage": "Group H",
+    "stage_simple": "Group H",
+    "match": "Uruguay vs Spain",
+    "venue": "Zapopan, Mexico",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-26T20:00:00"
+  },
+  {
+    "matchId": "M_G065",
+    "date": "Friday, June 26",
+    "time_et": "11:00 PM ET",
+    "time_uk": "4am",
+    "stage": "Group G",
+    "stage_simple": "Group G",
+    "match": "New Zealand vs Belgium",
+    "venue": "Vancouver, Canada",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-26T23:00:00"
+  },
+  {
+    "matchId": "M_G066",
+    "date": "Friday, June 26",
+    "time_et": "11:00 PM ET",
+    "time_uk": "4am",
+    "stage": "Group G",
+    "stage_simple": "Group G",
+    "match": "Egypt vs Iran",
+    "venue": "Seattle, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-26T23:00:00"
+  },
+  {
+    "matchId": "M_G067",
+    "date": "Saturday, June 27",
+    "time_et": "5:00 PM ET",
+    "time_uk": "10pm",
+    "stage": "Group L",
+    "stage_simple": "Group L",
+    "match": "Panama vs England",
+    "venue": "New Jersey, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-27T17:00:00"
+  },
+  {
+    "matchId": "M_G068",
+    "date": "Saturday, June 27",
+    "time_et": "5:00 PM ET",
+    "time_uk": "10pm",
+    "stage": "Group L",
+    "stage_simple": "Group L",
+    "match": "Croatia vs Ghana",
+    "venue": "Philadelphia, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-27T17:00:00"
+  },
+  {
+    "matchId": "M_G069",
+    "date": "Saturday, June 27",
+    "time_et": "7:30 PM ET",
+    "time_uk": "12.30am",
+    "stage": "Group K",
+    "stage_simple": "Group K",
+    "match": "Colombia vs Portugal",
+    "venue": "Miami, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-27T19:30:00"
+  },
+  {
+    "matchId": "M_G070",
+    "date": "Saturday, June 27",
+    "time_et": "7:30 PM ET",
+    "time_uk": "12.30am",
+    "stage": "Group K",
+    "stage_simple": "Group K",
+    "match": "DR Congo vs Uzbekistan",
+    "venue": "Atlanta, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-27T19:30:00"
+  },
+  {
+    "matchId": "M_G071",
+    "date": "Saturday, June 27",
+    "time_et": "10:00 PM ET",
+    "time_uk": "3am",
+    "stage": "Group J",
+    "stage_simple": "Group J",
+    "match": "Algeria vs Austria",
+    "venue": "Kansas City, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-27T22:00:00"
+  },
+  {
+    "matchId": "M_G072",
+    "date": "Saturday, June 27",
+    "time_et": "10:00 PM ET",
+    "time_uk": "3am",
+    "stage": "Group J",
+    "stage_simple": "Group J",
+    "match": "Jordan vs Argentina",
+    "venue": "Arlington, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": false,
+    "ts": "2026-06-27T22:00:00"
+  },
+  {
+    "matchId": "M073",
+    "date": "Sunday, June 28",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Round of 32 - Match 73",
+    "stage_simple": "Round of 32",
+    "match": "Group A runners-up vs Group B runners-up",
+    "venue": "Los Angeles, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-06-28T15:00:00"
+  },
+  {
+    "matchId": "M076",
+    "date": "Monday, June 29",
+    "time_et": "1:00 PM ET",
+    "time_uk": "6pm",
+    "stage": "Round of 32 - Match 76",
+    "stage_simple": "Round of 32",
+    "match": "Group C winners vs Group F runners-up",
+    "venue": "Houston, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-06-29T13:00:00"
+  },
+  {
+    "matchId": "M074",
+    "date": "Monday, June 29",
+    "time_et": "4:30 PM ET",
+    "time_uk": "9.30pm",
+    "stage": "Round of 32 - Match 74",
+    "stage_simple": "Round of 32",
+    "match": "Group E winners vs Group A/B/C/D/F third place",
+    "venue": "Foxborough, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-06-29T16:30:00"
+  },
+  {
+    "matchId": "M075",
+    "date": "Monday, June 29",
+    "time_et": "9:00 PM ET",
+    "time_uk": "2am",
+    "stage": "Round of 32 - Match 75",
+    "stage_simple": "Round of 32",
+    "match": "Group F winners vs Group C runners-up",
+    "venue": "Guadalupe, Mexico",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-06-29T21:00:00"
+  },
+  {
+    "matchId": "M078",
+    "date": "Tuesday, June 30",
+    "time_et": "1:00 PM ET",
+    "time_uk": "6pm",
+    "stage": "Round of 32 - Match 78",
+    "stage_simple": "Round of 32",
+    "match": "Group E runners-up vs Group I runners-up",
+    "venue": "Arlington, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-06-30T13:00:00"
+  },
+  {
+    "matchId": "M077",
+    "date": "Tuesday, June 30",
+    "time_et": "5:00 PM ET",
+    "time_uk": "10pm",
+    "stage": "Round of 32 - Match 77",
+    "stage_simple": "Round of 32",
+    "match": "Group I winners vs Group C/D/F/G/H third place",
+    "venue": "New Jersey, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-06-30T17:00:00"
+  },
+  {
+    "matchId": "M079",
+    "date": "Tuesday, June 30",
+    "time_et": "9:00 PM ET",
+    "time_uk": "2am",
+    "stage": "Round of 32 - Match 79",
+    "stage_simple": "Round of 32",
+    "match": "Group A winners vs Group C/E/F/H/I third place",
+    "venue": "Mexico City, Mexico",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-06-30T21:00:00"
+  },
+  {
+    "matchId": "M080",
+    "date": "Wednesday, July 1",
+    "time_et": "12:00 PM ET",
+    "time_uk": "5pm",
+    "stage": "Round of 32 - Match 80",
+    "stage_simple": "Round of 32",
+    "match": "Group L winners vs Group E/H/I/J/K third place",
+    "venue": "Atlanta, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-01T12:00:00"
+  },
+  {
+    "matchId": "M082",
+    "date": "Wednesday, July 1",
+    "time_et": "4:00 PM ET",
+    "time_uk": "9pm",
+    "stage": "Round of 32 - Match 82",
+    "stage_simple": "Round of 32",
+    "match": "Group G winners vs Group A/E/H/I/J third place",
+    "venue": "Seattle, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-01T16:00:00"
+  },
+  {
+    "matchId": "M081",
+    "date": "Wednesday, July 1",
+    "time_et": "8:00 PM ET",
+    "time_uk": "1am",
+    "stage": "Round of 32 - Match 81",
+    "stage_simple": "Round of 32",
+    "match": "Group D winners vs Group B/E/F/I/J third place",
+    "venue": "Santa Clara, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-01T20:00:00"
+  },
+  {
+    "matchId": "M084",
+    "date": "Thursday, July 2",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Round of 32 - Match 84",
+    "stage_simple": "Round of 32",
+    "match": "Group H winners vs Group J runners-up",
+    "venue": "Los Angeles, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-02T15:00:00"
+  },
+  {
+    "matchId": "M083",
+    "date": "Thursday, July 2",
+    "time_et": "7:00 PM ET",
+    "time_uk": "12am",
+    "stage": "Round of 32 - Match 83",
+    "stage_simple": "Round of 32",
+    "match": "Group K runners-up vs Group L runners-up",
+    "venue": "Toronto, Canada",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-02T19:00:00"
+  },
+  {
+    "matchId": "M085",
+    "date": "Thursday, July 2",
+    "time_et": "11:00 PM ET",
+    "time_uk": "4am",
+    "stage": "Round of 32 - Match 85",
+    "stage_simple": "Round of 32",
+    "match": "Group B winners vs Group E/F/G/I/J third place",
+    "venue": "Vancouver, Canada",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-02T23:00:00"
+  },
+  {
+    "matchId": "M088",
+    "date": "Friday, July 3",
+    "time_et": "2:00 PM ET",
+    "time_uk": "7pm",
+    "stage": "Round of 32 - Match 88",
+    "stage_simple": "Round of 32",
+    "match": "Group D runners-up vs Group G runners-up",
+    "venue": "Arlington, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-03T14:00:00"
+  },
+  {
+    "matchId": "M086",
+    "date": "Friday, July 3",
+    "time_et": "6:00 PM ET",
+    "time_uk": "11pm",
+    "stage": "Round of 32 - Match 86",
+    "stage_simple": "Round of 32",
+    "match": "Group J winners vs Group H runners-up",
+    "venue": "Miami, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-03T18:00:00"
+  },
+  {
+    "matchId": "M087",
+    "date": "Friday, July 3",
+    "time_et": "9:30 PM ET",
+    "time_uk": "2.30am",
+    "stage": "Round of 32 - Match 87",
+    "stage_simple": "Round of 32",
+    "match": "Group K winners vs Group D/E/I/J/L third place",
+    "venue": "Kansas City, USA",
+    "networks": [
+      "FOX or FS1 (TBA)",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-03T21:30:00"
+  },
+  {
+    "matchId": "M090",
+    "date": "Saturday, July 4",
+    "time_et": "1:00 PM ET",
+    "time_uk": "6pm",
+    "stage": "Round of 16 - Match 90",
+    "stage_simple": "Round of 16",
+    "match": "Match 73 winners vs Match 75 winners",
+    "venue": "Houston, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-04T13:00:00"
+  },
+  {
+    "matchId": "M089",
+    "date": "Saturday, July 4",
+    "time_et": "5:00 PM ET",
+    "time_uk": "10pm",
+    "stage": "Round of 16 - Match 89",
+    "stage_simple": "Round of 16",
+    "match": "Match 74 winners vs Match 77 winners",
+    "venue": "Philadelphia, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-04T17:00:00"
+  },
+  {
+    "matchId": "M091",
+    "date": "Sunday, July 5",
+    "time_et": "4:00 PM ET",
+    "time_uk": "9pm",
+    "stage": "Round of 16 - Match 91",
+    "stage_simple": "Round of 16",
+    "match": "Match 76 winners vs Match 78 winners",
+    "venue": "New Jersey, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-05T16:00:00"
+  },
+  {
+    "matchId": "M092",
+    "date": "Sunday, July 5",
+    "time_et": "8:00 PM ET",
+    "time_uk": "1am",
+    "stage": "Round of 16 - Match 92",
+    "stage_simple": "Round of 16",
+    "match": "Match 79 winners vs Match 80 winners",
+    "venue": "Mexico City, Mexico",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-05T20:00:00"
+  },
+  {
+    "matchId": "M093",
+    "date": "Monday, July 6",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Round of 16 - Match 93",
+    "stage_simple": "Round of 16",
+    "match": "Match 83 winners vs Match 84 winners",
+    "venue": "Arlington, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-06T15:00:00"
+  },
+  {
+    "matchId": "M094",
+    "date": "Monday, July 6",
+    "time_et": "8:00 PM ET",
+    "time_uk": "1am",
+    "stage": "Round of 16 - Match 94",
+    "stage_simple": "Round of 16",
+    "match": "Match 81 winners vs Match 82 winners",
+    "venue": "Seattle, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-06T20:00:00"
+  },
+  {
+    "matchId": "M095",
+    "date": "Tuesday, July 7",
+    "time_et": "12:00 PM ET",
+    "time_uk": "5pm",
+    "stage": "Round of 16 - Match 95",
+    "stage_simple": "Round of 16",
+    "match": "Match 86 winners vs Match 88 winners",
+    "venue": "Atlanta, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-07T12:00:00"
+  },
+  {
+    "matchId": "M096",
+    "date": "Tuesday, July 7",
+    "time_et": "4:00 PM ET",
+    "time_uk": "9pm",
+    "stage": "Round of 16 - Match 96",
+    "stage_simple": "Round of 16",
+    "match": "Match 85 winners vs Match 87 winners",
+    "venue": "Vancouver, Canada",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-07T16:00:00"
+  },
+  {
+    "matchId": "M097",
+    "date": "Thursday, July 9",
+    "time_et": "4:00 PM ET",
+    "time_uk": "9pm",
+    "stage": "Quarter-final - Match 97",
+    "stage_simple": "Quarterfinal",
+    "match": "Match 89 winners vs Match 90 winners",
+    "venue": "Foxborough, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-09T16:00:00"
+  },
+  {
+    "matchId": "M098",
+    "date": "Friday, July 10",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Quarter-final - Match 98",
+    "stage_simple": "Quarterfinal",
+    "match": "Match 93 winners vs Match 94 winners",
+    "venue": "Los Angeles, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-10T15:00:00"
+  },
+  {
+    "matchId": "M099",
+    "date": "Saturday, July 11",
+    "time_et": "5:00 PM ET",
+    "time_uk": "10pm",
+    "stage": "Quarter-final - Match 99",
+    "stage_simple": "Quarterfinal",
+    "match": "Match 91 winners vs Match 92 winners",
+    "venue": "Miami, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-11T17:00:00"
+  },
+  {
+    "matchId": "M100",
+    "date": "Saturday, July 11",
+    "time_et": "9:00 PM ET",
+    "time_uk": "2am",
+    "stage": "Quarter-final - Match 100",
+    "stage_simple": "Quarterfinal",
+    "match": "Match 95 winners vs Match 96 winners",
+    "venue": "Kansas City, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-11T21:00:00"
+  },
+  {
+    "matchId": "M101",
+    "date": "Tuesday, July 14",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Semi-final - Match 101",
+    "stage_simple": "Semifinal",
+    "match": "Match 97 winners vs Match 98 winners",
+    "venue": "Arlington, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-14T15:00:00"
+  },
+  {
+    "matchId": "M102",
+    "date": "Wednesday, July 15",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Semi-final - Match 102",
+    "stage_simple": "Semifinal",
+    "match": "Match 99 winners vs Match 100 winners",
+    "venue": "Atlanta, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-15T15:00:00"
+  },
+  {
+    "matchId": "M103",
+    "date": "Saturday, July 18",
+    "time_et": "5:00 PM ET",
+    "time_uk": "10pm",
+    "stage": "Third Place Playoff - Match 103",
+    "stage_simple": "3rd Place",
+    "match": "Match 101 losers vs Match 102 losers",
+    "venue": "Miami, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-18T17:00:00"
+  },
+  {
+    "matchId": "M104",
+    "date": "Sunday, July 19",
+    "time_et": "3:00 PM ET",
+    "time_uk": "8pm",
+    "stage": "Final - Match 104",
+    "stage_simple": "Final",
+    "match": "Match 101 winners vs Match 102 winners",
+    "venue": "New Jersey, USA",
+    "networks": [
+      "FOX",
+      "Telemundo",
+      "Peacock Premium"
+    ],
+    "isPlaceholder": true,
+    "ts": "2026-07-19T15:00:00"
+  }
+]

@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 FIFA World Cup — Live Schedule & Bracket</title>
+<meta name="description" content="Live 2026 FIFA World Cup schedule with all 104 matches, US TV networks, and bracket updates as teams advance.">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f7f8fb;
+    --panel: #ffffff;
+    --panel-2: #eef1f7;
+    --text: #1a2238;
+    --muted: #6b7689;
+    --accent: #047857;
+    --accent-2: #1e3a8a;
+    --gold: #b8860b;
+    --fox: #003594;
+    --fs1: #f7b500;
+    --telemundo: #ffcd00;
+    --universo: #7c3aed;
+    --peacock: #14b8a6;
+    --tubi: #fa541c;
+    --border: rgba(26,34,56,0.10);
+    --shadow: 0 1px 2px rgba(15,23,42,0.04), 0 1px 3px rgba(15,23,42,0.06);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    font-size: 14px;
+  }
+  header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #047857 100%);
+    color: white;
+    padding: 28px 20px 22px;
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+  h1 { margin: 0 0 4px; font-size: 28px; letter-spacing: -0.4px; font-weight: 700; }
+  .subtitle { color: rgba(255,255,255,0.85); font-size: 14px; margin: 0; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; font-size: 12px; color: rgba(255,255,255,0.9); }
+  .meta-row span { background: rgba(0,0,0,0.2); padding: 4px 10px; border-radius: 12px; }
+  .status-bar {
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 0;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .status-bar strong { color: var(--text); font-weight: 600; }
+  .status-bar .dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); margin-right: 6px; vertical-align: middle; }
+  .status-bar .dot.stale { background: #f59e0b; }
+  .status-bar .dot.err { background: #dc2626; }
+  .controls {
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 12px 0;
+    box-shadow: var(--shadow);
+  }
+  .controls-inner { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .controls input, .controls select {
+    background: var(--panel-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 13px;
+    font-family: inherit;
+  }
+  .controls input { flex: 1; min-width: 180px; }
+  .controls input::placeholder { color: var(--muted); }
+  .clear-btn {
+    background: transparent;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    padding: 7px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+  }
+  .clear-btn:hover { color: var(--text); background: var(--panel-2); }
+  .count { color: var(--muted); font-size: 12px; padding: 0 6px; }
+  main { padding: 20px 0 60px; }
+  .day-group { margin-bottom: 24px; }
+  .day-header {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent-2);
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid var(--accent-2);
+  }
+  .match {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 6px;
+    display: grid;
+    grid-template-columns: 90px 1fr auto;
+    gap: 14px;
+    align-items: center;
+    box-shadow: var(--shadow);
+    transition: transform 0.1s, box-shadow 0.1s;
+  }
+  .match:hover { transform: translateY(-1px); box-shadow: 0 4px 8px rgba(15,23,42,0.08); }
+  .match.usa { border-left: 3px solid var(--gold); }
+  .match.live { border-left: 3px solid #dc2626; background: #fef9f9; }
+  .match.final { background: #f6faf7; }
+  .time { font-weight: 600; font-size: 14px; color: var(--accent-2); }
+  .time .uk { display: block; font-size: 10px; color: var(--muted); font-weight: 400; margin-top: 2px; }
+  .time .status { display: block; font-size: 10px; font-weight: 700; margin-top: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .time .status.LIVE { color: #dc2626; }
+  .time .status.FT { color: var(--muted); }
+  .center { min-width: 0; }
+  .teams { font-size: 16px; font-weight: 500; margin-bottom: 3px; }
+  .teams .placeholder { color: var(--muted); font-style: italic; font-weight: 400; }
+  .teams .score { font-weight: 700; color: var(--accent-2); margin: 0 8px; }
+  .teams .winner { font-weight: 700; }
+  .meta { font-size: 11px; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; }
+  .stage { color: var(--accent); font-weight: 600; }
+  .networks { display: flex; gap: 5px; flex-wrap: wrap; justify-content: flex-end; max-width: 260px; }
+  .net {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 7px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+  .net.FOX { background: var(--fox); color: white; }
+  .net.FS1 { background: var(--fs1); color: #1a1a1a; }
+  .net.Telemundo { background: var(--telemundo); color: #1a1a1a; }
+  .net.Universo { background: var(--universo); color: white; }
+  .net.Peacock { background: var(--peacock); color: white; }
+  .net.Tubi { background: var(--tubi); color: white; }
+  .net.TBA { background: var(--panel-2); color: var(--muted); border: 1px solid var(--border); }
+  .empty { text-align: center; padding: 40px; color: var(--muted); }
+  .pre-tournament {
+    background: #fefce8;
+    border: 1px solid #facc15;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    font-size: 13px;
+    color: #713f12;
+  }
+  .pre-tournament strong { color: #422006; }
+  .loading { text-align: center; padding: 60px; color: var(--muted); }
+  footer { text-align: center; padding: 20px; font-size: 11px; color: var(--muted); border-top: 1px solid var(--border); }
+  footer a { color: var(--accent); text-decoration: none; }
+  @media (max-width: 700px) {
+    .match { grid-template-columns: 70px 1fr; padding: 10px 12px; }
+    .networks { grid-column: 1 / -1; justify-content: flex-start; max-width: 100%; }
+    h1 { font-size: 22px; }
+    .teams { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>2026 FIFA World Cup</h1>
+    <p class="subtitle">Live schedule & bracket. Auto-updates as teams advance.</p>
+    <div class="meta-row">
+      <span>June 11 - July 19, 2026</span>
+      <span>48 teams - USA - Canada - Mexico</span>
+      <span>FOX - FS1 - Telemundo - Peacock</span>
+    </div>
+  </div>
+</header>
+<div class="status-bar">
+  <div class="wrap" id="status-line"><span class="dot"></span>Loading latest results...</div>
+</div>
+<div class="controls">
+  <div class="wrap controls-inner">
+    <input type="text" id="search" placeholder="Search team, country, venue..." autocomplete="off">
+    <select id="stage">
+      <option value="">All stages</option>
+    </select>
+    <select id="network">
+      <option value="">All networks</option>
+      <option value="FOX">FOX</option>
+      <option value="FS1">FS1</option>
+      <option value="Telemundo">Telemundo</option>
+      <option value="Universo">Universo</option>
+      <option value="Peacock Premium">Peacock</option>
+    </select>
+    <select id="country">
+      <option value="">All host countries</option>
+      <option value="USA">USA</option>
+      <option value="Canada">Canada</option>
+      <option value="Mexico">Mexico</option>
+    </select>
+    <button class="clear-btn" id="clear">Clear</button>
+    <span class="count" id="count"></span>
+  </div>
+</div>
+<main>
+  <div class="wrap" id="schedule"><div class="loading">Loading schedule...</div></div>
+</main>
+<footer>
+  Schedule from FIFA. Results auto-updated hourly from ESPN. Built as a static site, hosted on GitHub Pages.
+</footer>
+<script>
+let MATCHES = [];
+let RESULTS = {};
+let LAST_UPDATED = null;
+
+async function loadData() {
+  try {
+    const [scheduleRes, resultsRes] = await Promise.all([
+      fetch('data/schedule.json?_=' + Date.now()),
+      fetch('data/results.json?_=' + Date.now()),
+    ]);
+    MATCHES = await scheduleRes.json();
+    const resultsJson = await resultsRes.json();
+    RESULTS = resultsJson.matches || {};
+    LAST_UPDATED = resultsJson.last_updated;
+    updateStatus();
+    populateStages();
+    render();
+  } catch (e) {
+    document.getElementById('status-line').innerHTML =
+      `<span class="dot err"></span>Couldn't load data. ${e.message}`;
+    document.getElementById('schedule').innerHTML =
+      `<div class="empty">Failed to load schedule.</div>`;
+  }
+}
+
+function updateStatus() {
+  const el = document.getElementById('status-line');
+  const wrap = document.querySelector('.wrap');
+  if (!LAST_UPDATED) {
+    el.innerHTML = `<span class="dot"></span>Tournament starts <strong>Thursday, June 11, 2026</strong>. Results will appear here once games begin.`;
+    return;
+  }
+  const d = new Date(LAST_UPDATED);
+  const ageMin = Math.floor((Date.now() - d.getTime()) / 60000);
+  let dotClass = 'dot';
+  let ageLabel;
+  if (ageMin < 60) ageLabel = `${ageMin} min ago`;
+  else if (ageMin < 1440) { ageLabel = `${Math.floor(ageMin/60)}h ago`; if (ageMin > 180) dotClass = 'dot stale'; }
+  else { ageLabel = `${Math.floor(ageMin/1440)}d ago`; dotClass = 'dot stale'; }
+  const count = Object.keys(RESULTS).length;
+  el.innerHTML = `<span class="${dotClass}"></span>Last updated <strong>${ageLabel}</strong> (${d.toLocaleString()}) - ${count} match${count===1?'':'es'} with results.`;
+}
+
+function populateStages() {
+  const stages = [...new Set(MATCHES.map(m => m.stage_simple))];
+  const sel = document.getElementById('stage');
+  const order = ['Group A','Group B','Group C','Group D','Group E','Group F','Group G','Group H','Group I','Group J','Group K','Group L','Round of 32','Round of 16','Quarterfinal','Semifinal','3rd Place','Final'];
+  order.filter(s => stages.includes(s)).forEach(s => {
+    const opt = document.createElement('option');
+    opt.value = s; opt.textContent = s;
+    sel.appendChild(opt);
+  });
+  // Restore from localStorage
+  try {
+    const saved = JSON.parse(localStorage.getItem('wc26-filters') || '{}');
+    document.getElementById('search').value = saved.search || '';
+    document.getElementById('stage').value = saved.stage || '';
+    document.getElementById('network').value = saved.network || '';
+    document.getElementById('country').value = saved.country || '';
+  } catch {}
+}
+
+function netBadge(n) {
+  let cls = 'TBA';
+  if (n === 'FOX') cls = 'FOX';
+  else if (n === 'FS1') cls = 'FS1';
+  else if (n === 'Telemundo') cls = 'Telemundo';
+  else if (n === 'Universo') cls = 'Universo';
+  else if (n.startsWith('Peacock')) cls = 'Peacock';
+  else if (n === 'Tubi') cls = 'Tubi';
+  const label = n === 'Peacock Premium' ? 'Peacock' : n.replace(' (TBA)', '');
+  return `<span class="net ${cls}">${label}</span>`;
+}
+
+function resolvedTeams(m) {
+  const orig = m.match.split(' vs ');
+  const home = orig[0] || '';
+  const away = orig[1] || '';
+  const r = RESULTS[m.matchId] || {};
+  const homeFinal = r.homeOverride || home;
+  const awayFinal = r.awayOverride || away;
+  const isPHome = !r.homeOverride && /winner|loser|third place|runner/i.test(home);
+  const isPAway = !r.awayOverride && /winner|loser|third place|runner/i.test(away);
+  return [homeFinal, awayFinal, isPHome, isPAway];
+}
+
+function renderMatch(m) {
+  const [home, away, isPHome, isPAway] = resolvedTeams(m);
+  const r = RESULTS[m.matchId] || {};
+  const isUSA = home.includes('USA') || away.includes('USA') || home.includes('United States') || away.includes('United States');
+  const status = r.status || '';
+  const cls = ['match'];
+  if (isUSA) cls.push('usa');
+  if (status === 'LIVE') cls.push('live');
+  if (status === 'FT') cls.push('final');
+
+  let teamsHTML;
+  if (r.score) {
+    const winner = r.winner || '';
+    const homeCls = winner === home ? 'winner' : '';
+    const awayCls = winner === away ? 'winner' : '';
+    teamsHTML = `<span class="${homeCls}">${escapeHTML(home)}</span><span class="score">${escapeHTML(r.score)}</span><span class="${awayCls}">${escapeHTML(away)}</span>`;
+  } else {
+    const h = isPHome ? `<span class="placeholder">${escapeHTML(home)}</span>` : escapeHTML(home);
+    const a = isPAway ? `<span class="placeholder">${escapeHTML(away)}</span>` : escapeHTML(away);
+    teamsHTML = `${h} vs ${a}`;
+  }
+
+  let statusHTML = '';
+  if (status === 'LIVE') statusHTML = `<span class="status LIVE">LIVE${r.minute ? ' ' + escapeHTML(r.minute) : ''}</span>`;
+  else if (status === 'FT') statusHTML = `<span class="status FT">FT</span>`;
+
+  return `<div class="${cls.join(' ')}">
+    <div class="time">${escapeHTML(m.time_et.replace(' ET',''))}<span class="uk">${escapeHTML(m.time_uk.toUpperCase())} UK</span>${statusHTML}</div>
+    <div class="center">
+      <div class="teams">${teamsHTML}</div>
+      <div class="meta"><span class="stage">${escapeHTML(m.stage_simple)}</span><span>${escapeHTML(m.venue)}</span></div>
+    </div>
+    <div class="networks">${m.networks.map(netBadge).join('')}</div>
+  </div>`;
+}
+
+function escapeHTML(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function render() {
+  const q = document.getElementById('search').value.trim().toLowerCase();
+  const stage = document.getElementById('stage').value;
+  const network = document.getElementById('network').value;
+  const country = document.getElementById('country').value;
+
+  try {
+    localStorage.setItem('wc26-filters', JSON.stringify({
+      search: document.getElementById('search').value, stage, network, country,
+    }));
+  } catch {}
+
+  const filtered = MATCHES.filter(m => {
+    const [home, away] = resolvedTeams(m);
+    const blob = (home + ' ' + away + ' ' + m.venue + ' ' + m.stage).toLowerCase();
+    if (q && !blob.includes(q)) return false;
+    if (stage && m.stage_simple !== stage) return false;
+    if (network) {
+      const has = m.networks.some(n =>
+        n === network || (network === 'Peacock Premium' && n.startsWith('Peacock'))
+      );
+      if (!has) return false;
+    }
+    if (country && !m.venue.toLowerCase().includes(country.toLowerCase())) return false;
+    return true;
+  });
+
+  document.getElementById('count').textContent = `${filtered.length} ${filtered.length === 1 ? 'match' : 'matches'}`;
+
+  const sched = document.getElementById('schedule');
+  if (filtered.length === 0) {
+    sched.innerHTML = `<div class="empty">No matches match those filters.</div>`;
+    return;
+  }
+
+  const groups = {};
+  filtered.forEach(m => { (groups[m.date] = groups[m.date] || []).push(m); });
+
+  let html = '';
+  if (Object.keys(RESULTS).length === 0) {
+    html += `<div class="pre-tournament">
+      <strong>Tournament hasn't started yet.</strong> Once games begin June 11, scores and resolved knockout matchups will appear here automatically.
+    </div>`;
+  }
+  Object.keys(groups).forEach(date => {
+    html += `<div class="day-group"><div class="day-header">${escapeHTML(date)}</div>`;
+    groups[date].forEach(m => html += renderMatch(m));
+    html += `</div>`;
+  });
+  sched.innerHTML = html;
+}
+
+['search', 'stage', 'network', 'country'].forEach(id =>
+  document.getElementById(id).addEventListener('input', render)
+);
+document.getElementById('clear').addEventListener('click', () => {
+  ['search', 'stage', 'network', 'country'].forEach(id => document.getElementById(id).value = '');
+  render();
+});
+
+// Auto-refresh every 2 minutes
+setInterval(loadData, 120000);
+loadData();
+</script>
+</body>
+</html>
